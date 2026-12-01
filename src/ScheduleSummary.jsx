@@ -39,7 +39,7 @@ function ScheduleSummary({ selectedCourses, onRemoveCourse }) {
             </span>
             <strong> {total}</strong>
             {total > 16 ?
-            (<strong> !!! WARNING: CREDIT OVERLOAD !!!</strong>):(<div></div>)}
+            (<strong> !!! WARNING: CREDIT OVERLOAD (over 16 credits added) !!!</strong>):(<div></div>)}
             
         </div>
     </div>
